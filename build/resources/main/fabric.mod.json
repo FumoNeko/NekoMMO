@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "nekommo",
+	"version": "0.0.1+8.0.1",
+	"name": "NekoMMO",
+	"description": "A Greybox reimplementation of MCMMO for BTA compatibility.",
+	"authors": [
+		"Nekomata"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"icon": "icon.png",
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"master.NekoMMO"
+		]
+	},
+	"mixins": [
+		"NekoMMO.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4-bta.11",
+		"minecraft": "*",
+		"java": ">=17"
+	},
+	"suggests": {
+		"modmenu": ">=5.0.2"
+	}
+}

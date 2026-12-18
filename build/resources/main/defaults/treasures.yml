@@ -1,0 +1,27 @@
+groups:
+  all: &all [dirt, grass, retro_grass, sand, gravel, clay, soul_sand]
+
+excavation:
+  stick:            {amount: 2, chance: 2.0,   min_level: 10,  from: [mud]}
+  dust_glowstone:   {amount: 1, chance: 5.0,   min_level: 50,  from: [dirt, grass, retro_grass, sand]}
+  feather:          {amount: 3, chance: 1.0,   min_level: 50,  from: [mud]}
+  gunpowder:        {amount: 1, chance: 10.0,  min_level: 100, from: [gravel]}
+  potato:           {amount: 1, chance: 3.0,   min_level: 100, from: [dirt, mud]}
+  slime_ball:       {amount: 1, chance: 5.0,   min_level: 150, from: [clay]}
+  bone:             {amount: 1, chance: 10.0,  min_level: 200, from: [gravel, mud]}
+  apple:            {amount: 1, chance: 0.1,   min_level: 250, from: [grass, retro_grass]}
+  egg:              {amount: 1, chance: 1.0,   min_level: 250, from: [grass, retro_grass]}
+  string:           {amount: 1, chance: 5.0,   min_level: 250, from: [clay]}
+  music_disc_13:    {amount: 1, chance: 0.05,  min_level: 250, from: *all}
+  music_disc_cat:   {amount: 1, chance: 0.05,  min_level: 250, from: *all}
+  cocoa_beans:      {amount: 1, chance: 1.33,  min_level: 350, from: [dirt, grass, retro_grass, mud]}
+  diamond:          {amount: 1, chance: 0.13,  min_level: 350, from: [dirt, grass, retro_grass, sand, gravel, clay, soul_sand, mud]}
+  red_mushroom:     {amount: 1, chance: 0.5,   min_level: 500, from: [dirt, grass, retro_grass, mud]}
+  brown_mushroom:   {amount: 1, chance: 0.5,   min_level: 500, from: [dirt, grass, retro_grass, mud]}
+  bucket:           {amount: 1, chance: 0.1,   min_level: 500, from: [clay]}
+  clock:            {amount: 1, chance: 0.1,   min_level: 500, from: [clay]}
+  soul_sand:        {amount: 1, chance: 0.5,   min_level: 650, from: [sand]}
+  cake:             {amount: 1, chance: 0.05,  min_level: 750, from: *all}
+  cobweb:           {amount: 1, chance: 5.0,   min_level: 750, from: [clay]}
+  quartz:           {amount: 1, chance: 0.5,   min_level: 850, from: [dirt, grass, retro_grass, sand, gravel, soul_sand]}
+  netherrack:       {amount: 1, chance: 0.5,   min_level: 850, from: [gravel]}

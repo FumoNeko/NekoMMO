@@ -1,0 +1,2 @@
+# the amount of time in seconds between saving all player skills to disk (default: 5 minutes)
+SaveInterval: 300
