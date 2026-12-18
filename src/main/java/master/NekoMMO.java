@@ -43,6 +43,7 @@ import static java.lang.System.in;
 
 // problems:
 // no gigadrill
+//test
 
 public class NekoMMO implements ModInitializer {
 	public static PlayerData playerData;
